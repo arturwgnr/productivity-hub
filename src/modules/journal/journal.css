@@ -1,0 +1,116 @@
+.journal-wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 8px;
+}
+
+.journal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.journal-header h2 {
+  margin: 0;
+}
+
+.header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+button.ghost {
+  background: #2b2b2b;
+  color: #eee;
+  border: 1px solid #3a3a3a;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+button.ghost:hover {
+  background: #3a3a3a;
+}
+
+.journal-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 6px 0 10px;
+}
+
+.date-label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.date-label input[type="date"] {
+  height: 36px;
+  background: #2b2b2b;
+  color: #eee;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  padding: 0 10px;
+}
+
+.save-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #bcbcbc;
+  font-size: 0.9rem;
+}
+.save-indicator .dot {
+  width: 8px;
+  height: 8px;
+  background: #6cb1d6;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 8px rgba(108, 177, 214, 0.8);
+}
+
+.journal-textarea {
+  width: 100%;
+  min-height: 340px;
+  background: #1f1f1f;
+  color: #eee;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 1rem;
+  line-height: 1.6;
+  outline: none;
+  resize: vertical;
+  transition: 0.2s ease;
+}
+.journal-textarea:focus {
+  border-color: #497796;
+  box-shadow: 0 0 0 3px rgba(73, 119, 150, 0.25);
+}
+
+.journal-footer {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+button.danger {
+  background: #3b3b3b;
+  color: #eee;
+  border: 1px solid #444;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+button.danger:hover {
+  background: #4a4a4a;
+}
+
+.hint {
+  color: #9a9a9a;
+  font-size: 0.9rem;
+}

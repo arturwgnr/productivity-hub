@@ -1,0 +1,133 @@
+.pomodoro-wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 8px;
+  display: grid;
+  gap: 14px;
+}
+
+.pomodoro-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mode-tabs {
+  display: flex;
+  gap: 8px;
+}
+.tab {
+  background: #2b2b2b;
+  color: #eee;
+  border: 1px solid #3a3a3a;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.tab.active,
+.tab:hover {
+  background: #3a3a3a;
+}
+
+.cycles {
+  color: #bcbcbc;
+}
+
+.timer-card {
+  background: #1f1f1f;
+  border: 1px solid #333;
+  border-radius: 16px;
+  padding: 18px;
+  display: grid;
+  gap: 12px;
+}
+
+.timer-label {
+  text-align: center;
+  color: #bcbcbc;
+  font-weight: 600;
+}
+
+.timer-display {
+  font-size: 64px;
+  text-align: center;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.progress {
+  width: 100%;
+  height: 8px;
+  background: #2b2b2b;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid #333;
+}
+.progress .bar {
+  height: 100%;
+  background: #6cb1d6;
+  transform-origin: left center;
+  will-change: transform;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.controls button {
+  background: #2b2b2b;
+  color: #eee;
+  border: 1px solid #3a3a3a;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.controls button:hover {
+  background: #3a3a3a;
+}
+
+.config-card {
+  background: #1f1f1f;
+  border: 1px solid #333;
+  border-radius: 16px;
+  padding: 18px;
+  display: grid;
+  gap: 12px;
+}
+.config-card h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(120px, 1fr));
+  gap: 10px;
+}
+.grid label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.95rem;
+  color: #ddd;
+}
+.grid input {
+  height: 38px;
+  background: #2b2b2b;
+  color: #eee;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  padding: 0 10px;
+}
+
+.config-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.config-actions .hint {
+  color: #9a9a9a;
+  font-size: 0.9rem;
+}
